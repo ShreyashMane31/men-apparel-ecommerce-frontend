@@ -54,7 +54,7 @@ const ProductsCard = ({
         // Check if the price can be parsed as a number (returns true if it's a number).
         !isNaN(parseFloat(product.price))
         // If it's a valid number: prepend '$', parse as float, fix to 2 decimals.
-        ? `$${parseFloat(product.price).toFixed(2)}`
+        ? `₹${parseFloat(product.price).toFixed(2)}`
         // If not a valid number, display a generic message.
         : "Price not available";
     // Initialize variable to hold the content and style type for the badge.

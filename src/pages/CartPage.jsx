@@ -237,7 +237,7 @@ const CartPage = () => {
                                                 {/* Product name heading. */}
                                                 <h5 className="card-title mb-1">{item.product.name}</h5>
                                                 {/* Individual product price, muted text. */}
-                                                <p className="text-muted mb-2">${item.product.price}</p>
+                                                <p className="text-muted mb-2">₹{item.product.price}</p>
                                                 {/* // Flex container for quantity controls. */}
                                                 <div className="d-flex align-items-center">
                                                     {/* Decrease Quantity button. */}
@@ -267,7 +267,7 @@ const CartPage = () => {
                                             {/* // Column for subtotal and remove button (4 columns, right-aligned text). */}
                                             <div className="col-md-4 text-end">
                                                 {/* Item subtotal display (Quantity * Price), fixed to 2 decimals. */}
-                                                <h4 className="text-primary">${(item.quantity * item.product.price).toFixed(2)}</h4>
+                                                <h4 className="text-primary">₹{(item.quantity * item.product.price).toFixed(2)}</h4>
                                                 {/* Remove Item button. */}
                                                 <button
                                                     // Calls the remove item handler.
@@ -301,7 +301,7 @@ const CartPage = () => {
                                             {/* Subtotal label. */}
                                             <span>Subtotal:</span>
                                             {/* Subtotal value, bolded, fixed to 2 decimals. */}
-                                            <strong>${totalAmount.toFixed(2)}</strong>
+                                            <strong>₹{totalAmount.toFixed(2)}</strong>
                                         </li>
                                         {/* List item for Shipping. */}
                                         <li className="list-group-item d-flex justify-content-between">
@@ -315,7 +315,7 @@ const CartPage = () => {
                                             {/* Total label. */}
                                             <span>Total:</span>
                                             {/* Total value (same as subtotal here). */}
-                                            <span>${totalAmount.toFixed(2)}</span>
+                                            <span>₹{totalAmount.toFixed(2)}</span>
                                         </li>
                                     </ul>
                                     {/* Grid wrapper for the checkout button to make it full width. */}
