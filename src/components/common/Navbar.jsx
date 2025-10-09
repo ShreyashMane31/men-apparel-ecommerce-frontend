@@ -32,7 +32,7 @@ import {
 } from "react-icons/fa";
 // Importing custom CSS file for navbar-specific styles and animations.
 
-const email ="Shreyash@gmail.com"
+const adminEmails = import.meta.env.VITE_APP_ADMIN_EMAILS?.split(",") || [];
 // ================================
 // Navbar Component
 // ================================
@@ -135,7 +135,7 @@ const Navbar = () => {
               <>
                 {/* Check if current user is admin (email === "sanu@gmail.com").
                     If yes, show "Add Product" link. */}
-                {currentUser.email === email && (
+                {adminEmails.includes{currentUser.email} && (
                   <li className="nav-item">
                     <Link
                       className="nav-link nav-link-pro d-flex align-items-center text-font"
