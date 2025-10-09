@@ -135,7 +135,7 @@ const Navbar = () => {
               <>
                 {/* Check if current user is admin (email === "sanu@gmail.com").
                     If yes, show "Add Product" link. */}
-                {adminEmails.includes{currentUser.email} && (
+                {adminEmails.includes(currentUser.email) && (
                   <li className="nav-item">
                     <Link
                       className="nav-link nav-link-pro d-flex align-items-center text-font"
