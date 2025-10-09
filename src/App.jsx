@@ -12,9 +12,9 @@ import Footer from "./components/common/Footer";
 import ProductListPage from "./pages/ProductListPage";
 import ProductsPage from "./pages/ProductsPage";
 import ProductDetails from "./components/products/ProductDetails";
-import CartPage from "./pages/Cartpage";
 import OrderPage from "./pages/OrderPage";
 import ProfilePage from "./pages/ProfilePage";
+import CartPages from "./pages/CartPages";
 
 
 const App = () => {
@@ -52,7 +52,7 @@ const App = () => {
              <Route
           path="/carts"
           element={<PrivateRoute>
-            <CartPage/>
+            <CartPages/>
           </PrivateRoute>
         }/>
 

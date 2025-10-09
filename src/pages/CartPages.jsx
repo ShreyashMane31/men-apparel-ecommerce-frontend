@@ -36,7 +36,7 @@ import cartService from '../services/cartService';
  * @description Renders the shopping cart page, displaying all items and providing options to manage them.
  */
 // Define the main CartPage component.
-const CartPage = () => {
+const CartPages = () => {
     // State to hold the cart data (null until fetched).
     const [cart, setCart] = useState(null);
     // State to show if data is being fetched. Starts as true.
@@ -341,4 +341,4 @@ const CartPage = () => {
     );
 };
 // Export the component.
-export default CartPage;
+export default CartPages;
